@@ -1,3 +1,5 @@
+> **Repository attribution:** This repository contains an IDE-style portfolio whose original documentation credits [xCarter93](https://github.com/xCarter93) and links to [Patrick Carter's live site](https://patrickcarter.dev). That site is the upstream reference, not a deployment of this repository. Original design and code should be credited to their respective creators; account-specific changes should be documented separately.
+
 # IDE-Style Portfolio
 
 A modern, interactive portfolio website styled to look and function like a code editor. Built with Next.js 14, TypeScript, and Tailwind CSS.
